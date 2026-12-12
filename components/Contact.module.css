@@ -1,0 +1,39 @@
+.contact {
+  padding-top: rem(96px);
+  padding-bottom: rem(40px);
+  background: #0f2a1d;
+  color: #eef5f0;
+}
+
+.title {
+  font-size: clamp(rem(36px), 6vw, rem(64px));
+  line-height: 1.05;
+  color: #fff;
+}
+
+.text {
+  margin-top: rem(16px);
+  max-width: rem(560px);
+  font-size: rem(19px);
+  color: #b9cfc2;
+}
+
+.social {
+  display: inline-flex;
+  align-items: center;
+  gap: rem(6px);
+  color: #d5e5db;
+  text-decoration: none;
+  font-weight: 500;
+
+  &:hover {
+    color: #fff;
+  }
+}
+
+.footer {
+  margin-top: rem(80px);
+  padding-top: rem(20px);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  color: #8fa99a;
+}

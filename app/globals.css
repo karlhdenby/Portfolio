@@ -1,0 +1,30 @@
+:root {
+  --page-bg: #f7f6f2;
+  --surface: #ffffff;
+  --border: #e4e2da;
+  --muted: #5d6660;
+}
+
+[data-mantine-color-scheme='dark'] {
+  --page-bg: #111513;
+  --surface: #181d1a;
+  --border: #2a312d;
+  --muted: #9aa59f;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--page-bg);
+}
+
+section[id] {
+  scroll-margin-top: 80px;
+}
+
+::selection {
+  background: var(--mantine-color-evergreen-2);
+  color: #0b2a1c;
+}

@@ -1,0 +1,11 @@
+.group {
+  padding: rem(24px);
+  border: 1px solid var(--border);
+  border-radius: var(--mantine-radius-lg);
+  background: var(--surface);
+}
+
+.icon {
+  flex-shrink: 0;
+  color: var(--mantine-primary-color-filled);
+}

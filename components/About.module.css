@@ -1,0 +1,18 @@
+.stats {
+  align-self: start;
+}
+
+.stat {
+  padding: rem(20px);
+  border: 1px solid var(--border);
+  border-radius: var(--mantine-radius-md);
+  background: var(--page-bg);
+}
+
+.value {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: rem(34px);
+  line-height: 1.1;
+  color: var(--mantine-primary-color-filled);
+  margin-bottom: rem(4px);
+}

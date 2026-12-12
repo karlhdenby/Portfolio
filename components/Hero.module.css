@@ -1,0 +1,40 @@
+.hero {
+  padding-top: rem(112px);
+  padding-bottom: rem(96px);
+
+  @media (max-width: $mantine-breakpoint-sm) {
+    padding-top: rem(64px);
+    padding-bottom: rem(64px);
+  }
+}
+
+.dot {
+  display: inline-block;
+  width: rem(8px);
+  height: rem(8px);
+  border-radius: 50%;
+  background: var(--mantine-primary-color-filled);
+}
+
+.title {
+  font-size: clamp(rem(44px), 8vw, rem(88px));
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.role {
+  display: block;
+  margin-top: rem(12px);
+  font-size: 0.5em;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--mantine-primary-color-filled);
+}
+
+.tagline {
+  margin-top: rem(28px);
+  max-width: rem(620px);
+  font-size: clamp(rem(18px), 2.2vw, rem(21px));
+  line-height: 1.55;
+  color: var(--muted);
+}

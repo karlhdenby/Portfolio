@@ -1,0 +1,40 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: rem(28px);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--mantine-radius-lg);
+  transition: border-color 150ms ease, transform 150ms ease;
+
+  &:hover {
+    border-color: var(--mantine-primary-color-filled);
+    transform: translateY(-2px);
+  }
+}
+
+.kind {
+  font-size: var(--mantine-font-size-xs);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: rem(6px);
+}
+
+.name {
+  font-size: rem(26px);
+  margin-bottom: rem(10px);
+}
+
+.list {
+  color: var(--mantine-color-text);
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: rem(4px);
+  font-size: var(--mantine-font-size-sm);
+  font-weight: 600;
+}

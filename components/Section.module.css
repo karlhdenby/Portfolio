@@ -1,0 +1,28 @@
+.section {
+  padding-block: rem(88px);
+  border-top: 1px solid var(--border);
+
+  @media (max-width: $mantine-breakpoint-sm) {
+    padding-block: rem(56px);
+  }
+
+  &[data-alt] {
+    background: var(--surface);
+  }
+}
+
+.eyebrow {
+  font-size: var(--mantine-font-size-xs);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--mantine-primary-color-filled);
+  margin-bottom: rem(8px);
+}
+
+.title {
+  font-size: clamp(rem(28px), 4vw, rem(40px));
+  line-height: 1.15;
+  margin-bottom: rem(40px);
+  max-width: rem(720px);
+}

@@ -1,0 +1,25 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  height: rem(64px);
+  background: color-mix(in srgb, var(--page-bg) 85%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+
+.brand {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: rem(20px);
+  font-weight: 500;
+}
+
+.link {
+  font-size: var(--mantine-font-size-sm);
+  color: var(--muted);
+  transition: color 120ms ease;
+
+  &:hover {
+    color: var(--mantine-color-text);
+  }
+}
